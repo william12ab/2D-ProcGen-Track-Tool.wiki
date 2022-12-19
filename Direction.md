@@ -7,4 +7,6 @@ W= n pos = right. S pos= left.
 Sw= n,w= right . S,e=left. 
 Nw=s,w=left. M n,e pos= right.
 
-Use those for left and right  
+Use those for left and right. 
+
+Change height for until there’s a change of one? 
